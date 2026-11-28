@@ -13,7 +13,7 @@
 [ -z "$VIOLET_WATCH_COPY" ] && { c=$(mktemp /tmp/violet-watch.XXXXXX.sh); cp "$0" "$c"; VIOLET_WATCH_COPY=1 exec bash "$c" "$(cd "$(dirname "$0")/.." && pwd)"; }
 cd "$1" || exit 1          # runs from a temp copy, so 'git pull' can update this file safely
 export PY=${PY:-$HOME/.violet-venv/bin/python}
-DONE=$HOME/.violet-jobs-done; touch "$DONE"; mkdir -p jobs/log
+DONE=${VIOLET_JOBS_DONE:-$HOME/.violet-jobs-done}; touch "$DONE"; mkdir -p jobs/log
 echo "watching $(pwd) — Ctrl+C to stop"
 pending(){ for j in jobs/*.job; do [ -f "$j" ] || continue; n=$(basename "$j" .job); grep -qx "$n" "$DONE" || echo "$j"; done; }
 while true; do
