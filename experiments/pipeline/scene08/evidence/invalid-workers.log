@@ -1,0 +1,6 @@
+usage: render_frames.py [-h] [--fmt {h,v}] [--mode MODE] [--full] [--thr THR]
+                        [--frames {jpeg,png}] [--workers WORKERS]
+                        [--keep-frames] [--dependency DEPENDENCY]
+                        [--print-key]
+                        html t0 t1 out
+render_frames.py: error: Finite positive time range and a positive worker count required

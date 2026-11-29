@@ -1,0 +1,6 @@
+{
+  "scene_sha256": "a8a4a544f193ba617245a657a28a5d796edda9d4ec1c98017f4020516cad859f",
+  "renderer_sha256": "1145a28cee7730d872f30c8dc9f1e98c345003d23c87918d893dcaa997ebafb1",
+  "location": "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v1",
+  "source_commit": "e29e155 plus experimental scene08 changes; awaiting acceptance"
+}

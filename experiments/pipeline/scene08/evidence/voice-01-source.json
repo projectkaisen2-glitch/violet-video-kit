@@ -1,0 +1,32 @@
+[
+ {
+  "word": "An",
+  "start": 0.0,
+  "end": 0.117
+ },
+ {
+  "word": "empty",
+  "start": 0.117,
+  "end": 0.454
+ },
+ {
+  "word": "list",
+  "start": 0.454,
+  "end": 0.892
+ },
+ {
+  "word": "crashes",
+  "start": 0.892,
+  "end": 1.367
+ },
+ {
+  "word": "this",
+  "start": 1.367,
+  "end": 1.529
+ },
+ {
+  "word": "average.",
+  "start": 1.529,
+  "end": 2.106
+ }
+]

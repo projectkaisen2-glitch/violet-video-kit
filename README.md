@@ -118,3 +118,5 @@ measured audio, cache/resume guarantees and limits are in
 These changes apply to EP04/EP05 editorial and the new shared renderer;
 legacy EP03/render_local is unchanged. Never start the production watcher
 without the owner's separate instruction.
+
+First 8.4-second experiment and measured 2/4/6/10-worker comparison: [scene08 review](experiments/pipeline/scene08/REVIEW.md). Plan/text approved; video and technical choices await owner evaluation.

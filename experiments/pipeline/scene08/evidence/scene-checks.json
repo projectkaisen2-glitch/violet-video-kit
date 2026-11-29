@@ -1,0 +1,678 @@
+{
+  "legacy_h": {
+    "errors": [],
+    "sync": [
+      {
+        "word": "list",
+        "voice": 1.054,
+        "event_frame": 31,
+        "screen_time": 1.0333333333333334,
+        "delta_ms": -20.667
+      },
+      {
+        "word": "crashes",
+        "voice": 1.492,
+        "event_frame": 44,
+        "screen_time": 1.4666666666666666,
+        "delta_ms": -25.333
+      },
+      {
+        "word": "average",
+        "voice": 2.129,
+        "event_frame": 63,
+        "screen_time": 2.1,
+        "delta_ms": -29.0
+      },
+      {
+        "word": "guard",
+        "voice": 4.742,
+        "event_frame": 142,
+        "screen_time": 4.733333333333333,
+        "delta_ms": -8.667
+      },
+      {
+        "word": "case",
+        "voice": 5.417,
+        "event_frame": 162,
+        "screen_time": 5.4,
+        "delta_ms": -17.0
+      },
+      {
+        "word": "return",
+        "voice": 6.029999999999999,
+        "event_frame": 180,
+        "screen_time": 6.0,
+        "delta_ms": -30.0
+      },
+      {
+        "word": "zero",
+        "voice": 6.442,
+        "event_frame": 193,
+        "screen_time": 6.433333333333334,
+        "delta_ms": -8.667
+      }
+    ],
+    "random_pixel_comparisons": 28,
+    "idle_pass": true,
+    "hold_pass": true,
+    "first": {
+      "t": 0,
+      "variant": "legacy",
+      "format": "h",
+      "source": "def average(values):\n    return sum(values) / len(values)",
+      "prefix": 0,
+      "typing": false,
+      "failure": "ZeroDivisionError: division by zero",
+      "denominator": {
+        "x": 911.75,
+        "y": 265,
+        "width": 225.203125,
+        "height": 40,
+        "top": 265,
+        "right": 1136.953125,
+        "bottom": 305,
+        "left": 911.75
+      },
+      "error": {
+        "x": 338,
+        "y": 765.59375,
+        "width": 632.15625,
+        "height": 35,
+        "top": 765.59375,
+        "right": 970.15625,
+        "bottom": 800.59375,
+        "left": 338
+      },
+      "input": {
+        "x": 842.453125,
+        "y": 532,
+        "width": 33.71875,
+        "height": 33,
+        "top": 532,
+        "right": 876.171875,
+        "bottom": 565,
+        "left": 842.453125
+      },
+      "hold": false,
+      "sourceFont": 34,
+      "errorFont": 30,
+      "actualValues": {
+        "values": [],
+        "sum(values)": 0,
+        "len(values)": 0
+      },
+      "triggers": {
+        "empty": false,
+        "crash": false,
+        "cause": false,
+        "guard": false,
+        "case": false,
+        "return": false,
+        "zero": false
+      }
+    },
+    "last": {
+      "t": 8.366667,
+      "variant": "legacy",
+      "format": "h",
+      "source": "def average(values):\n    if not values:\n        return 0\n    return sum(values) / len(values)",
+      "prefix": 36,
+      "typing": false,
+      "failure": "ZeroDivisionError: division by zero",
+      "denominator": {
+        "x": 906.5,
+        "y": 384.75,
+        "width": 225.203125,
+        "height": 40,
+        "top": 384.75,
+        "right": 1131.703125,
+        "bottom": 424.75,
+        "left": 906.5
+      },
+      "error": {
+        "x": 338,
+        "y": 765.59375,
+        "width": 632.15625,
+        "height": 35,
+        "top": 765.59375,
+        "right": 970.15625,
+        "bottom": 800.59375,
+        "left": 338
+      },
+      "input": {
+        "x": 842.453125,
+        "y": 532,
+        "width": 33.71875,
+        "height": 33,
+        "top": 532,
+        "right": 876.171875,
+        "bottom": 565,
+        "left": 842.453125
+      },
+      "hold": true,
+      "sourceFont": 34,
+      "errorFont": 30,
+      "actualValues": {
+        "values": [],
+        "sum(values)": 0,
+        "len(values)": 0
+      },
+      "triggers": {
+        "empty": true,
+        "crash": true,
+        "cause": true,
+        "guard": true,
+        "case": true,
+        "return": true,
+        "zero": true
+      }
+    }
+  },
+  "improved_h": {
+    "errors": [],
+    "sync": [
+      {
+        "word": "list",
+        "voice": 1.054,
+        "event_frame": 31,
+        "screen_time": 1.0333333333333334,
+        "delta_ms": -20.667
+      },
+      {
+        "word": "crashes",
+        "voice": 1.492,
+        "event_frame": 44,
+        "screen_time": 1.4666666666666666,
+        "delta_ms": -25.333
+      },
+      {
+        "word": "average",
+        "voice": 2.129,
+        "event_frame": 63,
+        "screen_time": 2.1,
+        "delta_ms": -29.0
+      },
+      {
+        "word": "guard",
+        "voice": 4.742,
+        "event_frame": 142,
+        "screen_time": 4.733333333333333,
+        "delta_ms": -8.667
+      },
+      {
+        "word": "case",
+        "voice": 5.417,
+        "event_frame": 162,
+        "screen_time": 5.4,
+        "delta_ms": -17.0
+      },
+      {
+        "word": "return",
+        "voice": 6.029999999999999,
+        "event_frame": 180,
+        "screen_time": 6.0,
+        "delta_ms": -30.0
+      },
+      {
+        "word": "zero",
+        "voice": 6.442,
+        "event_frame": 193,
+        "screen_time": 6.433333333333334,
+        "delta_ms": -8.667
+      }
+    ],
+    "random_pixel_comparisons": 28,
+    "idle_pass": true,
+    "hold_pass": true,
+    "first": {
+      "t": 0,
+      "variant": "improved",
+      "format": "h",
+      "source": "def average(values):\n    return sum(values) / len(values)",
+      "prefix": 0,
+      "typing": false,
+      "failure": "ZeroDivisionError: division by zero",
+      "denominator": {
+        "x": 911.75,
+        "y": 265,
+        "width": 225.203125,
+        "height": 40,
+        "top": 265,
+        "right": 1136.953125,
+        "bottom": 305,
+        "left": 911.75
+      },
+      "error": {
+        "x": 338,
+        "y": 765.59375,
+        "width": 632.15625,
+        "height": 35,
+        "top": 765.59375,
+        "right": 970.15625,
+        "bottom": 800.59375,
+        "left": 338
+      },
+      "input": {
+        "x": 842.453125,
+        "y": 532,
+        "width": 33.71875,
+        "height": 33,
+        "top": 532,
+        "right": 876.171875,
+        "bottom": 565,
+        "left": 842.453125
+      },
+      "hold": false,
+      "sourceFont": 34,
+      "errorFont": 30,
+      "actualValues": {
+        "values": [],
+        "sum(values)": 0,
+        "len(values)": 0
+      },
+      "triggers": {
+        "empty": false,
+        "crash": false,
+        "cause": false,
+        "guard": false,
+        "case": false,
+        "return": false,
+        "zero": false
+      }
+    },
+    "last": {
+      "t": 8.366667,
+      "variant": "improved",
+      "format": "h",
+      "source": "def average(values):\n    if not values:\n        return 0\n    return sum(values) / len(values)",
+      "prefix": 36,
+      "typing": false,
+      "failure": "ZeroDivisionError: division by zero",
+      "denominator": {
+        "x": 906.5,
+        "y": 384.75,
+        "width": 225.203125,
+        "height": 40,
+        "top": 384.75,
+        "right": 1131.703125,
+        "bottom": 424.75,
+        "left": 906.5
+      },
+      "error": {
+        "x": 338,
+        "y": 765.59375,
+        "width": 632.15625,
+        "height": 35,
+        "top": 765.59375,
+        "right": 970.15625,
+        "bottom": 800.59375,
+        "left": 338
+      },
+      "input": {
+        "x": 842.453125,
+        "y": 532,
+        "width": 33.71875,
+        "height": 33,
+        "top": 532,
+        "right": 876.171875,
+        "bottom": 565,
+        "left": 842.453125
+      },
+      "hold": true,
+      "sourceFont": 34,
+      "errorFont": 30,
+      "actualValues": {
+        "values": [],
+        "sum(values)": 0,
+        "len(values)": 0
+      },
+      "triggers": {
+        "empty": true,
+        "crash": true,
+        "cause": true,
+        "guard": true,
+        "case": true,
+        "return": true,
+        "zero": true
+      }
+    }
+  },
+  "legacy_v": {
+    "errors": [],
+    "sync": [
+      {
+        "word": "list",
+        "voice": 1.054,
+        "event_frame": 31,
+        "screen_time": 1.0333333333333334,
+        "delta_ms": -20.667
+      },
+      {
+        "word": "crashes",
+        "voice": 1.492,
+        "event_frame": 44,
+        "screen_time": 1.4666666666666666,
+        "delta_ms": -25.333
+      },
+      {
+        "word": "average",
+        "voice": 2.129,
+        "event_frame": 63,
+        "screen_time": 2.1,
+        "delta_ms": -29.0
+      },
+      {
+        "word": "guard",
+        "voice": 4.742,
+        "event_frame": 142,
+        "screen_time": 4.733333333333333,
+        "delta_ms": -8.667
+      },
+      {
+        "word": "case",
+        "voice": 5.417,
+        "event_frame": 162,
+        "screen_time": 5.4,
+        "delta_ms": -17.0
+      },
+      {
+        "word": "return",
+        "voice": 6.029999999999999,
+        "event_frame": 180,
+        "screen_time": 6.0,
+        "delta_ms": -30.0
+      },
+      {
+        "word": "zero",
+        "voice": 6.442,
+        "event_frame": 193,
+        "screen_time": 6.433333333333334,
+        "delta_ms": -8.667
+      }
+    ],
+    "random_pixel_comparisons": 28,
+    "idle_pass": true,
+    "hold_pass": true,
+    "first": {
+      "t": 0,
+      "variant": "legacy",
+      "format": "v",
+      "source": "def average(values):\n    return sum(values) / len(values)",
+      "prefix": 0,
+      "typing": false,
+      "failure": "ZeroDivisionError: division by zero",
+      "denominator": {
+        "x": 723.953125,
+        "y": 322,
+        "width": 251.6875,
+        "height": 44,
+        "top": 322,
+        "right": 975.640625,
+        "bottom": 366,
+        "left": 723.953125
+      },
+      "error": {
+        "x": 101,
+        "y": 1204.796875,
+        "width": 758.609375,
+        "height": 41,
+        "top": 1204.796875,
+        "right": 859.609375,
+        "bottom": 1245.796875,
+        "left": 101
+      },
+      "input": {
+        "x": 636.609375,
+        "y": 816,
+        "width": 37.328125,
+        "height": 36,
+        "top": 816,
+        "right": 673.9375,
+        "bottom": 852,
+        "left": 636.609375
+      },
+      "hold": false,
+      "sourceFont": 38,
+      "errorFont": 36,
+      "actualValues": {
+        "values": [],
+        "sum(values)": 0,
+        "len(values)": 0
+      },
+      "triggers": {
+        "empty": false,
+        "crash": false,
+        "cause": false,
+        "guard": false,
+        "case": false,
+        "return": false,
+        "zero": false
+      }
+    },
+    "last": {
+      "t": 8.366667,
+      "variant": "legacy",
+      "format": "v",
+      "source": "def average(values):\n    if not values:\n        return 0\n    return sum(values) / len(values)",
+      "prefix": 36,
+      "typing": false,
+      "failure": "ZeroDivisionError: division by zero",
+      "denominator": {
+        "x": 722.953125,
+        "y": 466,
+        "width": 251.6875,
+        "height": 44,
+        "top": 466,
+        "right": 974.640625,
+        "bottom": 510,
+        "left": 722.953125
+      },
+      "error": {
+        "x": 101,
+        "y": 1204.796875,
+        "width": 758.609375,
+        "height": 41,
+        "top": 1204.796875,
+        "right": 859.609375,
+        "bottom": 1245.796875,
+        "left": 101
+      },
+      "input": {
+        "x": 636.609375,
+        "y": 816,
+        "width": 37.328125,
+        "height": 36,
+        "top": 816,
+        "right": 673.9375,
+        "bottom": 852,
+        "left": 636.609375
+      },
+      "hold": true,
+      "sourceFont": 38,
+      "errorFont": 36,
+      "actualValues": {
+        "values": [],
+        "sum(values)": 0,
+        "len(values)": 0
+      },
+      "triggers": {
+        "empty": true,
+        "crash": true,
+        "cause": true,
+        "guard": true,
+        "case": true,
+        "return": true,
+        "zero": true
+      }
+    }
+  },
+  "improved_v": {
+    "errors": [],
+    "sync": [
+      {
+        "word": "list",
+        "voice": 1.054,
+        "event_frame": 31,
+        "screen_time": 1.0333333333333334,
+        "delta_ms": -20.667
+      },
+      {
+        "word": "crashes",
+        "voice": 1.492,
+        "event_frame": 44,
+        "screen_time": 1.4666666666666666,
+        "delta_ms": -25.333
+      },
+      {
+        "word": "average",
+        "voice": 2.129,
+        "event_frame": 63,
+        "screen_time": 2.1,
+        "delta_ms": -29.0
+      },
+      {
+        "word": "guard",
+        "voice": 4.742,
+        "event_frame": 142,
+        "screen_time": 4.733333333333333,
+        "delta_ms": -8.667
+      },
+      {
+        "word": "case",
+        "voice": 5.417,
+        "event_frame": 162,
+        "screen_time": 5.4,
+        "delta_ms": -17.0
+      },
+      {
+        "word": "return",
+        "voice": 6.029999999999999,
+        "event_frame": 180,
+        "screen_time": 6.0,
+        "delta_ms": -30.0
+      },
+      {
+        "word": "zero",
+        "voice": 6.442,
+        "event_frame": 193,
+        "screen_time": 6.433333333333334,
+        "delta_ms": -8.667
+      }
+    ],
+    "random_pixel_comparisons": 28,
+    "idle_pass": true,
+    "hold_pass": true,
+    "first": {
+      "t": 0,
+      "variant": "improved",
+      "format": "v",
+      "source": "def average(values):\n    return sum(values) / len(values)",
+      "prefix": 0,
+      "typing": false,
+      "failure": "ZeroDivisionError: division by zero",
+      "denominator": {
+        "x": 723.953125,
+        "y": 322,
+        "width": 251.6875,
+        "height": 44,
+        "top": 322,
+        "right": 975.640625,
+        "bottom": 366,
+        "left": 723.953125
+      },
+      "error": {
+        "x": 101,
+        "y": 1204.796875,
+        "width": 758.609375,
+        "height": 41,
+        "top": 1204.796875,
+        "right": 859.609375,
+        "bottom": 1245.796875,
+        "left": 101
+      },
+      "input": {
+        "x": 636.609375,
+        "y": 816,
+        "width": 37.328125,
+        "height": 36,
+        "top": 816,
+        "right": 673.9375,
+        "bottom": 852,
+        "left": 636.609375
+      },
+      "hold": false,
+      "sourceFont": 38,
+      "errorFont": 36,
+      "actualValues": {
+        "values": [],
+        "sum(values)": 0,
+        "len(values)": 0
+      },
+      "triggers": {
+        "empty": false,
+        "crash": false,
+        "cause": false,
+        "guard": false,
+        "case": false,
+        "return": false,
+        "zero": false
+      }
+    },
+    "last": {
+      "t": 8.366667,
+      "variant": "improved",
+      "format": "v",
+      "source": "def average(values):\n    if not values:\n        return 0\n    return sum(values) / len(values)",
+      "prefix": 36,
+      "typing": false,
+      "failure": "ZeroDivisionError: division by zero",
+      "denominator": {
+        "x": 722.953125,
+        "y": 466,
+        "width": 251.6875,
+        "height": 44,
+        "top": 466,
+        "right": 974.640625,
+        "bottom": 510,
+        "left": 722.953125
+      },
+      "error": {
+        "x": 101,
+        "y": 1204.796875,
+        "width": 758.609375,
+        "height": 41,
+        "top": 1204.796875,
+        "right": 859.609375,
+        "bottom": 1245.796875,
+        "left": 101
+      },
+      "input": {
+        "x": 636.609375,
+        "y": 816,
+        "width": 37.328125,
+        "height": 36,
+        "top": 816,
+        "right": 673.9375,
+        "bottom": 852,
+        "left": 636.609375
+      },
+      "hold": true,
+      "sourceFont": 38,
+      "errorFont": 36,
+      "actualValues": {
+        "values": [],
+        "sum(values)": 0,
+        "len(values)": 0
+      },
+      "triggers": {
+        "empty": true,
+        "crash": true,
+        "cause": true,
+        "guard": true,
+        "case": true,
+        "return": true,
+        "zero": true
+      }
+    }
+  }
+}

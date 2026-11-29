@@ -1,0 +1,106 @@
+[
+  {
+    "name": "legacy_h",
+    "video": "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/out/review-v2/legacy_h.mp4",
+    "render": {
+      "command": [
+        "/home/kaisen/violet-video-kit/.venv-violet/bin/python",
+        "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3/tools/render_frames.py",
+        "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3/scene/scene.html",
+        "0",
+        "8.4",
+        "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3/out/clips/legacy_h.mp4",
+        "--fmt",
+        "h",
+        "--frames",
+        "png",
+        "--full",
+        "--workers",
+        "10"
+      ],
+      "seconds": 77.0010688049988,
+      "peak_tree_rss_sampled_bytes": 5176954880,
+      "memory_method": "sum /proc tree VmRSS at 50ms; includes shared-page double counting; sampled lower bound for short peaks",
+      "exit_code": 0
+    },
+    "full_production_seconds": 82.50280264499997
+  },
+  {
+    "name": "improved_h",
+    "video": "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/out/review-v2/improved_h.mp4",
+    "render": {
+      "command": [
+        "/home/kaisen/violet-video-kit/.venv-violet/bin/python",
+        "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3/tools/render_frames.py",
+        "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3/scene/scene.html",
+        "0",
+        "8.4",
+        "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3/out/clips/improved_h.mp4",
+        "--fmt",
+        "h",
+        "--frames",
+        "png",
+        "--full",
+        "--workers",
+        "10"
+      ],
+      "seconds": 77.50390286500078,
+      "peak_tree_rss_sampled_bytes": 5178990592,
+      "memory_method": "sum /proc tree VmRSS at 50ms; includes shared-page double counting; sampled lower bound for short peaks",
+      "exit_code": 0
+    },
+    "full_production_seconds": 82.8027407339996
+  },
+  {
+    "name": "legacy_v",
+    "video": "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/out/review-v2/legacy_v.mp4",
+    "render": {
+      "command": [
+        "/home/kaisen/violet-video-kit/.venv-violet/bin/python",
+        "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3/tools/render_frames.py",
+        "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3/scene/scene.html",
+        "0",
+        "8.4",
+        "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3/out/clips/legacy_v.mp4",
+        "--fmt",
+        "v",
+        "--frames",
+        "png",
+        "--full",
+        "--workers",
+        "10"
+      ],
+      "seconds": 43.84560883499944,
+      "peak_tree_rss_sampled_bytes": 4717723648,
+      "memory_method": "sum /proc tree VmRSS at 50ms; includes shared-page double counting; sampled lower bound for short peaks",
+      "exit_code": 0
+    },
+    "full_production_seconds": 47.701044747000196
+  },
+  {
+    "name": "improved_v",
+    "video": "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/out/review-v2/improved_v.mp4",
+    "render": {
+      "command": [
+        "/home/kaisen/violet-video-kit/.venv-violet/bin/python",
+        "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3/tools/render_frames.py",
+        "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3/scene/scene.html",
+        "0",
+        "8.4",
+        "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3/out/clips/improved_v.mp4",
+        "--fmt",
+        "v",
+        "--frames",
+        "png",
+        "--full",
+        "--workers",
+        "10"
+      ],
+      "seconds": 43.17955072800032,
+      "peak_tree_rss_sampled_bytes": 4692258816,
+      "memory_method": "sum /proc tree VmRSS at 50ms; includes shared-page double counting; sampled lower bound for short peaks",
+      "exit_code": 0
+    },
+    "full_production_seconds": 47.05104337600096
+  }
+]

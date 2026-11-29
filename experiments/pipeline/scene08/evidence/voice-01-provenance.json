@@ -1,0 +1,110 @@
+{
+  "source_wav_sha256": "5ad69e97ed2f5a77778c2271549fc00c17575ee764caf9518265a0ffdac5483f",
+  "source_json_sha256": "4b45958fb34905f07819c1178b676b8610274c6283d5ae8868c0e9d228721189",
+  "output_wav_sha256": "b3e3e172409e71e6757f390c6fefcc86499784aa90146a8905f69445ba64f600",
+  "output_json_sha256": "4b45958fb34905f07819c1178b676b8610274c6283d5ae8868c0e9d228721189",
+  "text_sha256": "f03632046d170474f0709870bf9a19be5f2e628d73026ff9df70fe8518f85409",
+  "validation": {
+    "duration": 2.1064583333333333,
+    "sample_count": 50555,
+    "words": 6,
+    "expected_words": 6,
+    "word_sequence_exact": true,
+    "expected": [
+      "an",
+      "empty",
+      "list",
+      "crashes",
+      "this",
+      "average"
+    ],
+    "actual": [
+      "an",
+      "empty",
+      "list",
+      "crashes",
+      "this",
+      "average"
+    ],
+    "edge_silence": [
+      0.017125,
+      0.00575
+    ],
+    "silence_pass": true,
+    "last_word_end": 2.106
+  },
+  "normalization": {
+    "pass1": {
+      "input_i": "-20.44",
+      "input_tp": "-1.00",
+      "input_lra": "0.00",
+      "input_thresh": "-30.44",
+      "output_i": "-20.54",
+      "output_tp": "-1.10",
+      "output_lra": "0.00",
+      "output_thresh": "-30.54",
+      "normalization_type": "linear",
+      "target_offset": "4.54"
+    },
+    "attempts": [
+      {
+        "output": {
+          "input_i": "-20.55",
+          "input_tp": "-1.10",
+          "input_lra": "0.00",
+          "input_thresh": "-30.55",
+          "output_i": "-20.55",
+          "output_tp": "-1.10",
+          "output_lra": "0.00",
+          "output_thresh": "-30.55",
+          "normalization_type": "linear",
+          "target_offset": "4.55"
+        },
+        "filter": "loudnorm=I=-16:TP=-1.1:LRA=11:linear=true:measured_I=-20.44:measured_TP=-1.00:measured_LRA=0.00:measured_thresh=-30.44:offset=4.54"
+      },
+      {
+        "output": {
+          "input_i": "-16.35",
+          "input_tp": "-1.09",
+          "input_lra": "0.00",
+          "input_thresh": "-26.35",
+          "output_i": "-16.35",
+          "output_tp": "-1.10",
+          "output_lra": "0.00",
+          "output_thresh": "-26.35",
+          "normalization_type": "linear",
+          "target_offset": "0.35"
+        },
+        "filter": "volume=4.550000000000001dB,aresample=192000,alimiter=limit=0.881048873008014:level=false:latency=true:attack=5:release=50,aresample=24000"
+      },
+      {
+        "output": {
+          "input_i": "-16.05",
+          "input_tp": "-1.10",
+          "input_lra": "0.00",
+          "input_thresh": "-26.05",
+          "output_i": "-16.06",
+          "output_tp": "-1.10",
+          "output_lra": "0.00",
+          "output_thresh": "-26.06",
+          "normalization_type": "linear",
+          "target_offset": "0.06"
+        },
+        "filter": "volume=0.3500000000000014dB,aresample=192000,alimiter=limit=0.881048873008014:level=false:latency=true:attack=5:release=50,aresample=24000"
+      }
+    ],
+    "output": {
+      "input_i": "-16.05",
+      "input_tp": "-1.10",
+      "input_lra": "0.00",
+      "input_thresh": "-26.05",
+      "output_i": "-16.06",
+      "output_tp": "-1.10",
+      "output_lra": "0.00",
+      "output_thresh": "-26.06",
+      "normalization_type": "linear",
+      "target_offset": "0.06"
+    }
+  },
+  "duration_changed": false
+}

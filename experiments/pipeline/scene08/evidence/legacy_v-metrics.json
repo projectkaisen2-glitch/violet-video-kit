@@ -1,0 +1,21 @@
+{
+  "command": [
+    "/home/kaisen/violet-video-kit/.venv-violet/bin/python",
+    "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3/tools/render_frames.py",
+    "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3/scene/scene.html",
+    "0",
+    "8.4",
+    "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3/out/clips/legacy_v.mp4",
+    "--fmt",
+    "v",
+    "--frames",
+    "png",
+    "--full",
+    "--workers",
+    "10"
+  ],
+  "seconds": 43.84560883499944,
+  "peak_tree_rss_sampled_bytes": 4717723648,
+  "memory_method": "sum /proc tree VmRSS at 50ms; includes shared-page double counting; sampled lower bound for short peaks",
+  "exit_code": 0
+}

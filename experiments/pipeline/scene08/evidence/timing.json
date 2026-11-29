@@ -1,0 +1,164 @@
+{
+  "duration": 8.4,
+  "voice_offsets": [
+    0.6,
+    4.6
+  ],
+  "words": [
+    {
+      "word": "An",
+      "start": 0.6,
+      "end": 0.717,
+      "block": "01"
+    },
+    {
+      "word": "empty",
+      "start": 0.717,
+      "end": 1.054,
+      "block": "01"
+    },
+    {
+      "word": "list",
+      "start": 1.054,
+      "end": 1.492,
+      "block": "01"
+    },
+    {
+      "word": "crashes",
+      "start": 1.492,
+      "end": 1.967,
+      "block": "01"
+    },
+    {
+      "word": "this",
+      "start": 1.967,
+      "end": 2.129,
+      "block": "01"
+    },
+    {
+      "word": "average.",
+      "start": 2.129,
+      "end": 2.706,
+      "block": "01"
+    },
+    {
+      "word": "I'll",
+      "start": 4.6,
+      "end": 4.742,
+      "block": "02"
+    },
+    {
+      "word": "guard",
+      "start": 4.742,
+      "end": 5.005,
+      "block": "02"
+    },
+    {
+      "word": "the",
+      "start": 5.005,
+      "end": 5.117,
+      "block": "02"
+    },
+    {
+      "word": "empty",
+      "start": 5.117,
+      "end": 5.417,
+      "block": "02"
+    },
+    {
+      "word": "case",
+      "start": 5.417,
+      "end": 5.904999999999999,
+      "block": "02"
+    },
+    {
+      "word": "and",
+      "start": 5.904999999999999,
+      "end": 6.029999999999999,
+      "block": "02"
+    },
+    {
+      "word": "return",
+      "start": 6.029999999999999,
+      "end": 6.442,
+      "block": "02"
+    },
+    {
+      "word": "zero.",
+      "start": 6.442,
+      "end": 6.881,
+      "block": "02"
+    }
+  ],
+  "origins": [
+    {
+      "block": "01",
+      "offset": 0.6,
+      "json_sha256": "4b45958fb34905f07819c1178b676b8610274c6283d5ae8868c0e9d228721189"
+    },
+    {
+      "block": "02",
+      "offset": 4.6,
+      "json_sha256": "1a9c087a951305f49b057040dd1b7f4c52e4ac36dba62e1b7d19df83396614e8"
+    }
+  ],
+  "cues": {
+    "empty": 1.014,
+    "crash": 1.452,
+    "cause": 2.089,
+    "guard": 4.702,
+    "case": 5.377,
+    "return": 5.989999999999999,
+    "zero": 6.402,
+    "cursor_start": 4.15,
+    "cursor_end": 4.56,
+    "save": 7.0,
+    "hold": 7.15,
+    "end": 8.4
+  },
+  "events": [
+    {
+      "word": "list",
+      "occurrence": 1,
+      "offset": 0.6,
+      "event": 1.014
+    },
+    {
+      "word": "crashes",
+      "occurrence": 1,
+      "offset": 0.6,
+      "event": 1.452
+    },
+    {
+      "word": "average",
+      "occurrence": 1,
+      "offset": 0.6,
+      "event": 2.089
+    },
+    {
+      "word": "guard",
+      "occurrence": 1,
+      "offset": 4.6,
+      "event": 4.702
+    },
+    {
+      "word": "case",
+      "occurrence": 1,
+      "offset": 4.6,
+      "event": 5.377
+    },
+    {
+      "word": "return",
+      "occurrence": 1,
+      "offset": 4.6,
+      "event": 5.989999999999999
+    },
+    {
+      "word": "zero",
+      "occurrence": 1,
+      "offset": 4.6,
+      "event": 6.402
+    }
+  ],
+  "status": "experimental; approved plan, awaiting video acceptance"
+}

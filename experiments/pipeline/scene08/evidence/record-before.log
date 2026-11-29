@@ -1,0 +1,19 @@
+test_empty (test_average.AverageTest.test_empty) ... [31mERROR[0m
+test_numbers (test_average.AverageTest.test_numbers) ... [32mok[0m
+
+======================================================================
+[31mERROR[0m[1;31m: test_empty (test_average.AverageTest.test_empty)[0m
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File [35m"/tmp/violet-average-example-20261129/test_average.py"[0m, line [35m6[0m, in [35mtest_empty[0m
+    self.assertEqual([31maverage[0m[1;31m([])[0m, 0)
+                     [31m~~~~~~~[0m[1;31m^^^^[0m
+  File [35m"/tmp/violet-average-example-20261129/average.py"[0m, line [35m2[0m, in [35maverage[0m
+    return [31msum(values) [0m[1;31m/[0m[31m len(values)[0m
+           [31m~~~~~~~~~~~~[0m[1;31m^[0m[31m~~~~~~~~~~~~[0m
+[1;35mZeroDivisionError[0m: [35mdivision by zero[0m
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+[1;31mFAILED[0m ([1;31merrors=1[0m)

@@ -1,0 +1,78 @@
+{
+  "key": "4f954d4334d6f8c25df2bfd8bd8b87c96f4cba4a35caaeb4e324f230db6ea0dd",
+  "duration": 8.4,
+  "voice_starts": [
+    0.6,
+    4.6
+  ],
+  "normalization": {
+    "pass1": {
+      "input_i": "-16.52",
+      "input_tp": "-1.10",
+      "input_lra": "3.50",
+      "input_thresh": "-26.91",
+      "output_i": "-14.81",
+      "output_tp": "-1.50",
+      "output_lra": "3.00",
+      "output_thresh": "-25.16",
+      "normalization_type": "dynamic",
+      "target_offset": "0.81"
+    },
+    "attempts": [
+      {
+        "output": {
+          "input_i": "-14.56",
+          "input_tp": "-1.50",
+          "input_lra": "3.10",
+          "input_thresh": "-24.94",
+          "output_i": "-14.10",
+          "output_tp": "-1.50",
+          "output_lra": "3.20",
+          "output_thresh": "-24.44",
+          "normalization_type": "dynamic",
+          "target_offset": "0.10"
+        },
+        "filter": "loudnorm=I=-14:TP=-1.5:LRA=11:linear=true:measured_I=-16.52:measured_TP=-1.10:measured_LRA=3.50:measured_thresh=-26.91:offset=0.81"
+      },
+      {
+        "output": {
+          "input_i": "-14.13",
+          "input_tp": "-1.50",
+          "input_lra": "3.10",
+          "input_thresh": "-24.51",
+          "output_i": "-13.91",
+          "output_tp": "-1.50",
+          "output_lra": "3.10",
+          "output_thresh": "-24.25",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.09"
+        },
+        "filter": "volume=0.5600000000000005dB,aresample=192000,alimiter=limit=0.8413951416451951:level=false:latency=true:attack=5:release=50,aresample=48000"
+      }
+    ],
+    "output": {
+      "input_i": "-14.13",
+      "input_tp": "-1.50",
+      "input_lra": "3.10",
+      "input_thresh": "-24.51",
+      "output_i": "-13.91",
+      "output_tp": "-1.50",
+      "output_lra": "3.10",
+      "output_thresh": "-24.25",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.09"
+    }
+  },
+  "encoded_measurement": {
+    "input_i": "-14.13",
+    "input_tp": "-1.49",
+    "input_lra": "3.10",
+    "input_thresh": "-24.51",
+    "output_i": "-13.91",
+    "output_tp": "-1.50",
+    "output_lra": "3.10",
+    "output_thresh": "-24.25",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.09"
+  }
+}

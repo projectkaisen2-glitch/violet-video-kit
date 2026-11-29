@@ -97,8 +97,8 @@ s.layer(VioletMotion.terminalLayer(preElement, terminalJSON,
 .venv-violet/bin/python ep05/ed/render.py 01 0 10 test.mp4 --fmt v --frames jpeg
 ```
 
-Старые позиционные аргументы render.py сохранены. По умолчанию 2 Chromium,
-максимум 4 (`--workers`/VIOLET_WORKERS); это меняет параллелизм, не картинку.
+Старые позиционные аргументы render.py сохранены. По умолчанию восстановлен прежний выбор `min(10, max(3, CPU count))`
+(на проверенном ноутбуке — 10 Chromium); верхнего программного лимита нет (`--workers`/VIOLET_WORKERS, положительное целое). Прежние 10 процессов снова доступны. Число процессов меняет параллелизм, не картинку; экспериментальное сравнение 2/4/6/10 находится в `experiments/pipeline/scene08/REVIEW.md`.
 30 fps, пять подкадров при движении; `--full` — все пять всегда. x264 medium,
 CRF16, high, yuv420p; h=2560×1440, v=1080×1920. ffmpeg ограничен двумя потоками.
 

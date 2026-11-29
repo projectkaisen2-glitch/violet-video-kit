@@ -1,0 +1,99 @@
+{
+  "source_wav_sha256": "74b3beaaf238dbde07a845b46d770808158cf27d129d4efc323053960dafb415",
+  "source_json_sha256": "1a9c087a951305f49b057040dd1b7f4c52e4ac36dba62e1b7d19df83396614e8",
+  "output_wav_sha256": "a8a8dab2c53ff0c4b48afa202f9a7b27d604230e7df16642e5d9c2bef9766d36",
+  "output_json_sha256": "1a9c087a951305f49b057040dd1b7f4c52e4ac36dba62e1b7d19df83396614e8",
+  "text_sha256": "caf92683e426487aece007559989fbc16d483b03bfba658399fe8df0e8783cb7",
+  "validation": {
+    "duration": 2.28175,
+    "sample_count": 54762,
+    "words": 8,
+    "expected_words": 8,
+    "word_sequence_exact": true,
+    "expected": [
+      "ill",
+      "guard",
+      "the",
+      "empty",
+      "case",
+      "and",
+      "return",
+      "zero"
+    ],
+    "actual": [
+      "ill",
+      "guard",
+      "the",
+      "empty",
+      "case",
+      "and",
+      "return",
+      "zero"
+    ],
+    "edge_silence": [
+      0.017541666666666667,
+      0.0014583333333333334
+    ],
+    "silence_pass": true,
+    "last_word_end": 2.281
+  },
+  "normalization": {
+    "pass1": {
+      "input_i": "-18.07",
+      "input_tp": "-1.00",
+      "input_lra": "0.00",
+      "input_thresh": "-28.07",
+      "output_i": "-18.17",
+      "output_tp": "-1.10",
+      "output_lra": "0.00",
+      "output_thresh": "-28.17",
+      "normalization_type": "linear",
+      "target_offset": "2.17"
+    },
+    "attempts": [
+      {
+        "output": {
+          "input_i": "-18.18",
+          "input_tp": "-1.10",
+          "input_lra": "0.00",
+          "input_thresh": "-28.18",
+          "output_i": "-18.18",
+          "output_tp": "-1.10",
+          "output_lra": "0.00",
+          "output_thresh": "-28.18",
+          "normalization_type": "linear",
+          "target_offset": "2.18"
+        },
+        "filter": "loudnorm=I=-16:TP=-1.1:LRA=11:linear=true:measured_I=-18.07:measured_TP=-1.00:measured_LRA=0.00:measured_thresh=-28.07:offset=2.17"
+      },
+      {
+        "output": {
+          "input_i": "-16.11",
+          "input_tp": "-1.10",
+          "input_lra": "0.00",
+          "input_thresh": "-26.11",
+          "output_i": "-16.11",
+          "output_tp": "-1.10",
+          "output_lra": "0.00",
+          "output_thresh": "-26.11",
+          "normalization_type": "linear",
+          "target_offset": "0.11"
+        },
+        "filter": "volume=2.1799999999999997dB,aresample=192000,alimiter=limit=0.881048873008014:level=false:latency=true:attack=5:release=50,aresample=24000"
+      }
+    ],
+    "output": {
+      "input_i": "-16.11",
+      "input_tp": "-1.10",
+      "input_lra": "0.00",
+      "input_thresh": "-26.11",
+      "output_i": "-16.11",
+      "output_tp": "-1.10",
+      "output_lra": "0.00",
+      "output_thresh": "-26.11",
+      "normalization_type": "linear",
+      "target_offset": "0.11"
+    }
+  },
+  "duration_changed": false
+}

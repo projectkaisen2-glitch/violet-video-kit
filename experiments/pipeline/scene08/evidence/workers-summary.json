@@ -1,0 +1,66 @@
+{
+  "span": [
+    4.3,
+    6.6
+  ],
+  "format": "h",
+  "intermediate": "png",
+  "full_subframes": 5,
+  "runs": 2,
+  "summary": [
+    {
+      "workers": 2,
+      "median_seconds": 39.22009235150017,
+      "range_seconds": [
+        38.245560330000444,
+        40.1946243729999
+      ],
+      "peak_rss_bytes": 1235771392,
+      "peak_pss_bytes": 969577472,
+      "min_available_bytes": 8662421504,
+      "max_swap_used_bytes": 0,
+      "stable": true
+    },
+    {
+      "workers": 4,
+      "median_seconds": 28.14566688099967,
+      "range_seconds": [
+        27.951312956000038,
+        28.340020805999302
+      ],
+      "peak_rss_bytes": 2202042368,
+      "peak_pss_bytes": 1023850496,
+      "min_available_bytes": 8404271104,
+      "max_swap_used_bytes": 0,
+      "stable": true
+    },
+    {
+      "workers": 6,
+      "median_seconds": 25.39501842649952,
+      "range_seconds": [
+        24.96418062399971,
+        25.825856228999328
+      ],
+      "peak_rss_bytes": 3182993408,
+      "peak_pss_bytes": 1235694592,
+      "min_available_bytes": 8126930944,
+      "max_swap_used_bytes": 0,
+      "stable": true
+    },
+    {
+      "workers": 10,
+      "median_seconds": 23.06931324299967,
+      "range_seconds": [
+        23.042468970999835,
+        23.096157514999504
+      ],
+      "peak_rss_bytes": 5086900224,
+      "peak_pss_bytes": 1859238912,
+      "min_available_bytes": 7720611840,
+      "max_swap_used_bytes": 0,
+      "stable": true
+    }
+  ],
+  "fastest_measured_workers": 10,
+  "method": "serial orders 2,4,6,10 then 10,6,4,2; 50ms RSS, 500ms PSS; system memory/swap monitored; per-output cold frame cache; PNG pixels and MP4 SHA compared"
+}

@@ -1,0 +1,8 @@
+{
+  "scene_sha256": "df191ca4e3401f496ff0c9d623f0b7acdbf4c9d4e83ae7f6c9200909c6bdaa79",
+  "renderer_sha256": "1145a28cee7730d872f30c8dc9f1e98c345003d23c87918d893dcaa997ebafb1",
+  "location": "/home/kaisen/violet-video-kit/experiments/pipeline/scene08/work/render-project-v3",
+  "experimental": true,
+  "first_frame_has_code_error": true,
+  "opening_cursor_visits_real_error_then_denominator": true
+}

@@ -1,0 +1,530 @@
+{
+  "legacy_h": {
+    "frame_count": 252,
+    "decoded_audio_sha256": "37546731c20e6b6e7a6aa062f5119ad9a880dbfd14e7997deee3c792487e215c",
+    "decoded_audio_identical": true,
+    "glyph_sync": [
+      {
+        "word": "guard",
+        "voice_seconds": 4.742,
+        "first_matching_frame": 141,
+        "screen_seconds": 4.7,
+        "delta_ms": -42.0,
+        "baseline_patch_mae": 48.192970275878906,
+        "matching_mae_threshold": 14.457891082763672,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      },
+      {
+        "word": "case",
+        "voice_seconds": 5.417,
+        "first_matching_frame": 161,
+        "screen_seconds": 5.366666666666666,
+        "delta_ms": -50.333,
+        "baseline_patch_mae": 15.049735069274902,
+        "matching_mae_threshold": 4.5149205207824705,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      },
+      {
+        "word": "return",
+        "voice_seconds": 6.029999999999999,
+        "first_matching_frame": 180,
+        "screen_seconds": 6.0,
+        "delta_ms": -30.0,
+        "baseline_patch_mae": 26.379310607910156,
+        "matching_mae_threshold": 7.9137931823730465,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      },
+      {
+        "word": "zero",
+        "voice_seconds": 6.442,
+        "first_matching_frame": 192,
+        "screen_seconds": 6.4,
+        "delta_ms": -42.0,
+        "baseline_patch_mae": 65.29693603515625,
+        "matching_mae_threshold": 19.589080810546875,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      }
+    ],
+    "cursor_transition_changed_pixels": [
+      2110,
+      3462,
+      5751,
+      40762,
+      33043,
+      40335,
+      39600,
+      39171,
+      35345,
+      34127,
+      32415
+    ],
+    "opening_changed_pixels": [
+      1480,
+      3369,
+      2930,
+      2214,
+      2523,
+      3645,
+      3996,
+      3487,
+      3692,
+      4771,
+      5149,
+      4705,
+      5156
+    ],
+    "cause_changed_pixels": [
+      1466,
+      2467,
+      5111,
+      7819,
+      7671,
+      8440,
+      10405,
+      9869,
+      6484,
+      4777,
+      4064,
+      2828
+    ],
+    "last_hold_mae_8bit": 0.23047019675925925,
+    "geometry": {
+      "guard": {
+        "x": 476.625,
+        "y": 268.75,
+        "width": 20.484375,
+        "height": 40,
+        "top": 268.75,
+        "right": 497.109375,
+        "bottom": 308.75,
+        "left": 476.625
+      },
+      "case": {
+        "x": 742.75,
+        "y": 268.75,
+        "width": 20.484375,
+        "height": 40,
+        "top": 268.75,
+        "right": 763.234375,
+        "bottom": 308.75,
+        "left": 742.75
+      },
+      "return": {
+        "x": 558.5,
+        "y": 326.75,
+        "width": 20.484375,
+        "height": 40,
+        "top": 326.75,
+        "right": 578.984375,
+        "bottom": 366.75,
+        "left": 558.5
+      },
+      "zero": {
+        "x": 701.796875,
+        "y": 326.75,
+        "width": 20.484375,
+        "height": 40,
+        "top": 326.75,
+        "right": 722.28125,
+        "bottom": 366.75,
+        "left": 701.796875
+      }
+    }
+  },
+  "improved_h": {
+    "frame_count": 252,
+    "decoded_audio_sha256": "37546731c20e6b6e7a6aa062f5119ad9a880dbfd14e7997deee3c792487e215c",
+    "decoded_audio_identical": true,
+    "glyph_sync": [
+      {
+        "word": "guard",
+        "voice_seconds": 4.742,
+        "first_matching_frame": 141,
+        "screen_seconds": 4.7,
+        "delta_ms": -42.0,
+        "baseline_patch_mae": 46.16379165649414,
+        "matching_mae_threshold": 13.849137496948241,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      },
+      {
+        "word": "case",
+        "voice_seconds": 5.417,
+        "first_matching_frame": 161,
+        "screen_seconds": 5.366666666666666,
+        "delta_ms": -50.333,
+        "baseline_patch_mae": 15.049735069274902,
+        "matching_mae_threshold": 4.5149205207824705,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      },
+      {
+        "word": "return",
+        "voice_seconds": 6.029999999999999,
+        "first_matching_frame": 180,
+        "screen_seconds": 6.0,
+        "delta_ms": -30.0,
+        "baseline_patch_mae": 26.379310607910156,
+        "matching_mae_threshold": 7.9137931823730465,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      },
+      {
+        "word": "zero",
+        "voice_seconds": 6.442,
+        "first_matching_frame": 192,
+        "screen_seconds": 6.4,
+        "delta_ms": -42.0,
+        "baseline_patch_mae": 65.29693603515625,
+        "matching_mae_threshold": 19.589080810546875,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      }
+    ],
+    "cursor_transition_changed_pixels": [
+      1846,
+      3200,
+      4318,
+      32650,
+      41113,
+      42167,
+      39612,
+      39875,
+      37525,
+      35571,
+      1718
+    ],
+    "opening_changed_pixels": [
+      1261,
+      3196,
+      2599,
+      1834,
+      2116,
+      2870,
+      3455,
+      3197,
+      3675,
+      4679,
+      4624,
+      5972,
+      6439
+    ],
+    "cause_changed_pixels": [
+      1130,
+      4401,
+      3500,
+      4601,
+      6795,
+      8185,
+      8756,
+      7515,
+      5728,
+      4797,
+      3823,
+      1500
+    ],
+    "last_hold_mae_8bit": 0.22896113642939814,
+    "geometry": {
+      "guard": {
+        "x": 476.625,
+        "y": 268.75,
+        "width": 20.484375,
+        "height": 40,
+        "top": 268.75,
+        "right": 497.109375,
+        "bottom": 308.75,
+        "left": 476.625
+      },
+      "case": {
+        "x": 742.75,
+        "y": 268.75,
+        "width": 20.484375,
+        "height": 40,
+        "top": 268.75,
+        "right": 763.234375,
+        "bottom": 308.75,
+        "left": 742.75
+      },
+      "return": {
+        "x": 558.5,
+        "y": 326.75,
+        "width": 20.484375,
+        "height": 40,
+        "top": 326.75,
+        "right": 578.984375,
+        "bottom": 366.75,
+        "left": 558.5
+      },
+      "zero": {
+        "x": 701.796875,
+        "y": 326.75,
+        "width": 20.484375,
+        "height": 40,
+        "top": 326.75,
+        "right": 722.28125,
+        "bottom": 366.75,
+        "left": 701.796875
+      }
+    }
+  },
+  "legacy_v": {
+    "frame_count": 252,
+    "decoded_audio_sha256": "37546731c20e6b6e7a6aa062f5119ad9a880dbfd14e7997deee3c792487e215c",
+    "decoded_audio_identical": true,
+    "glyph_sync": [
+      {
+        "word": "guard",
+        "voice_seconds": 4.742,
+        "first_matching_frame": 141,
+        "screen_seconds": 4.7,
+        "delta_ms": -42.0,
+        "baseline_patch_mae": 50.95170593261719,
+        "matching_mae_threshold": 15.285511779785155,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      },
+      {
+        "word": "case",
+        "voice_seconds": 5.417,
+        "first_matching_frame": 161,
+        "screen_seconds": 5.366666666666666,
+        "delta_ms": -50.333,
+        "baseline_patch_mae": 14.488636016845703,
+        "matching_mae_threshold": 4.346590805053711,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      },
+      {
+        "word": "return",
+        "voice_seconds": 6.029999999999999,
+        "first_matching_frame": 180,
+        "screen_seconds": 6.0,
+        "delta_ms": -30.0,
+        "baseline_patch_mae": 27.827381134033203,
+        "matching_mae_threshold": 8.34821434020996,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      },
+      {
+        "word": "zero",
+        "voice_seconds": 6.442,
+        "first_matching_frame": 192,
+        "screen_seconds": 6.4,
+        "delta_ms": -42.0,
+        "baseline_patch_mae": 70.51136016845703,
+        "matching_mae_threshold": 21.15340805053711,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      }
+    ],
+    "cursor_transition_changed_pixels": [
+      2496,
+      3543,
+      24519,
+      24640,
+      27149,
+      33240,
+      32638,
+      31779,
+      31905,
+      29202,
+      21580
+    ],
+    "opening_changed_pixels": [
+      895,
+      2303,
+      1129,
+      1650,
+      1709,
+      1962,
+      1412,
+      8869,
+      1474,
+      1543,
+      1831,
+      5700,
+      1965
+    ],
+    "cause_changed_pixels": [
+      1901,
+      1996,
+      9287,
+      10770,
+      5733,
+      6256,
+      10735,
+      10195,
+      5229,
+      3737,
+      6190,
+      5539
+    ],
+    "last_hold_mae_8bit": 0.25999582047325104,
+    "geometry": {
+      "guard": {
+        "x": 242.5,
+        "y": 334,
+        "width": 22.890625,
+        "height": 44,
+        "top": 334,
+        "right": 265.390625,
+        "bottom": 378,
+        "left": 242.5
+      },
+      "case": {
+        "x": 539.9375,
+        "y": 334,
+        "width": 22.890625,
+        "height": 44,
+        "top": 334,
+        "right": 562.828125,
+        "bottom": 378,
+        "left": 539.9375
+      },
+      "return": {
+        "x": 334.015625,
+        "y": 400,
+        "width": 22.890625,
+        "height": 44,
+        "top": 400,
+        "right": 356.90625,
+        "bottom": 444,
+        "left": 334.015625
+      },
+      "zero": {
+        "x": 494.171875,
+        "y": 400,
+        "width": 22.890625,
+        "height": 44,
+        "top": 400,
+        "right": 517.0625,
+        "bottom": 444,
+        "left": 494.171875
+      }
+    }
+  },
+  "improved_v": {
+    "frame_count": 252,
+    "decoded_audio_sha256": "37546731c20e6b6e7a6aa062f5119ad9a880dbfd14e7997deee3c792487e215c",
+    "decoded_audio_identical": true,
+    "glyph_sync": [
+      {
+        "word": "guard",
+        "voice_seconds": 4.742,
+        "first_matching_frame": 141,
+        "screen_seconds": 4.7,
+        "delta_ms": -42.0,
+        "baseline_patch_mae": 50.227272033691406,
+        "matching_mae_threshold": 15.068181610107422,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      },
+      {
+        "word": "case",
+        "voice_seconds": 5.417,
+        "first_matching_frame": 161,
+        "screen_seconds": 5.366666666666666,
+        "delta_ms": -50.333,
+        "baseline_patch_mae": 14.488636016845703,
+        "matching_mae_threshold": 4.346590805053711,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      },
+      {
+        "word": "return",
+        "voice_seconds": 6.029999999999999,
+        "first_matching_frame": 180,
+        "screen_seconds": 6.0,
+        "delta_ms": -30.0,
+        "baseline_patch_mae": 27.827381134033203,
+        "matching_mae_threshold": 8.34821434020996,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      },
+      {
+        "word": "zero",
+        "voice_seconds": 6.442,
+        "first_matching_frame": 192,
+        "screen_seconds": 6.4,
+        "delta_ms": -42.0,
+        "baseline_patch_mae": 70.51136016845703,
+        "matching_mae_threshold": 21.15340805053711,
+        "measure": "decoded glyph foreground shape vs completed glyph; crop excludes caret; >=70% approach to reference"
+      }
+    ],
+    "cursor_transition_changed_pixels": [
+      5383,
+      1922,
+      3518,
+      24625,
+      25820,
+      30976,
+      33227,
+      32752,
+      30153,
+      23411,
+      21204
+    ],
+    "opening_changed_pixels": [
+      830,
+      2237,
+      1475,
+      928,
+      995,
+      1278,
+      1411,
+      1315,
+      1395,
+      1538,
+      9196,
+      1832,
+      1943
+    ],
+    "cause_changed_pixels": [
+      1118,
+      7699,
+      5696,
+      4187,
+      6189,
+      8773,
+      8297,
+      6057,
+      4640,
+      5776,
+      6948,
+      1417
+    ],
+    "last_hold_mae_8bit": 0.26172984182098763,
+    "geometry": {
+      "guard": {
+        "x": 242.5,
+        "y": 334,
+        "width": 22.890625,
+        "height": 44,
+        "top": 334,
+        "right": 265.390625,
+        "bottom": 378,
+        "left": 242.5
+      },
+      "case": {
+        "x": 539.9375,
+        "y": 334,
+        "width": 22.890625,
+        "height": 44,
+        "top": 334,
+        "right": 562.828125,
+        "bottom": 378,
+        "left": 539.9375
+      },
+      "return": {
+        "x": 334.015625,
+        "y": 400,
+        "width": 22.890625,
+        "height": 44,
+        "top": 400,
+        "right": 356.90625,
+        "bottom": 444,
+        "left": 334.015625
+      },
+      "zero": {
+        "x": 494.171875,
+        "y": 400,
+        "width": 22.890625,
+        "height": 44,
+        "top": 400,
+        "right": 517.0625,
+        "bottom": 444,
+        "left": 494.171875
+      }
+    }
+  }
+}

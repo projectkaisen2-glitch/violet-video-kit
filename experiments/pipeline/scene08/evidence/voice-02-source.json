@@ -1,0 +1,42 @@
+[
+ {
+  "word": "I'll",
+  "start": 0.0,
+  "end": 0.142
+ },
+ {
+  "word": "guard",
+  "start": 0.142,
+  "end": 0.405
+ },
+ {
+  "word": "the",
+  "start": 0.405,
+  "end": 0.517
+ },
+ {
+  "word": "empty",
+  "start": 0.517,
+  "end": 0.817
+ },
+ {
+  "word": "case",
+  "start": 0.817,
+  "end": 1.305
+ },
+ {
+  "word": "and",
+  "start": 1.305,
+  "end": 1.43
+ },
+ {
+  "word": "return",
+  "start": 1.43,
+  "end": 1.842
+ },
+ {
+  "word": "zero.",
+  "start": 1.842,
+  "end": 2.281
+ }
+]
