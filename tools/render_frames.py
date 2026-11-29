@@ -70,12 +70,12 @@ def main(argv=None, scene_dir=None):
     ap.add_argument('--fmt',choices=['h','v'],default='h');ap.add_argument('--mode',default='long')
     ap.add_argument('--full',action='store_true');ap.add_argument('--thr',type=float,default=1.5)
     ap.add_argument('--frames',choices=['jpeg','png'],default='jpeg')
-    ap.add_argument('--workers',type=int,default=int(os.environ.get('VIOLET_WORKERS','2')))
+    ap.add_argument('--workers',type=int,default=int(os.environ.get('VIOLET_WORKERS',str(min(10,max(3,os.cpu_count() or 2))))))
     ap.add_argument('--keep-frames',action='store_true');ap.add_argument('--dependency',action='append',default=[])
     ap.add_argument('--print-key',action='store_true')
     a=ap.parse_args(argv)
-    if not all(map(math.isfinite,(a.t0,a.t1,a.thr))) or a.t1<=a.t0 or not 1<=a.workers<=4:
-        ap.error('Finite positive time range and 1–4 workers required (16 GB CPU machine)')
+    if not all(map(math.isfinite,(a.t0,a.t1,a.thr))) or a.t1<=a.t0 or a.workers<1:
+        ap.error('Finite positive time range and a positive worker count required')
     html=(scene_dir/'out'/f'b{a.bid}.html') if scene_dir else a.html.resolve()
     out=scene_dir/'out'/a.out if scene_dir else Path(a.out).resolve()
     if out.suffix!='.mp4': ap.error('Output must end in .mp4')
@@ -160,7 +160,7 @@ def main(argv=None, scene_dir=None):
         report={'key':key,'options':opts,'stream':stream,'frames':n,'moving':int(moving.sum()),
             'score':score,'pass1_seconds':t1-start,'pass2_seconds':t2-t1,
             'seconds':time.monotonic()-start,'cache_bytes':sum(p.stat().st_size for p in tmp.glob('f*.'+ext)),
-            'cache':str(tmp)}
+            'cache':str(tmp),'workers':a.workers,'page_errors':errors}
         # MP4 is published only after decode and exact frame-count validation.
         mp=manifest.with_suffix('.json.part');mp.write_text(json.dumps(report,indent=2));mp.replace(manifest)
         part.replace(out)

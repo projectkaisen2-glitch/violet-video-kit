@@ -26,3 +26,6 @@ node_modules/
 experiments/pipeline/out/
 experiments/pipeline/work/
 .motion-cache/
+experiments/pipeline/scene08/work/
+experiments/pipeline/scene08/out/
+experiments/pipeline/scene08/evidence/review-v1/
