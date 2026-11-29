@@ -1,0 +1,33 @@
+{
+  "checked_on": "2026-11-29",
+  "assets": [
+    {
+      "file": "work/audio-assets/keyboard.ogg",
+      "creator": "Anonimski",
+      "license": "CC0-1.0",
+      "recorded": true,
+      "source": "https://commons.wikimedia.org/wiki/File:IBM_M2_sound.ogg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/1/16/IBM_M2_sound.ogg",
+      "sha256": "e620684e9b03b62319fb48da6149392cfd4042615e17a891554f8a9f6ac8515e"
+    },
+    {
+      "file": "work/audio-assets/mouse.ogg",
+      "creator": "Darklanlan",
+      "license": "CC0-1.0",
+      "recorded": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Computer_mouse_right_click.ogg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Computer_mouse_right_click.ogg",
+      "sha256": "42933a7bc65a81669ebadfceae25c99d5450acac5d14fbb10647f2ffa5678d2e"
+    },
+    {
+      "file": "work/audio-assets/elementary.mp3",
+      "creator": "Scott Buckley",
+      "license": "CC-BY-4.0",
+      "source": "https://www.scottbuckley.com.au/library/elementary/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2017/07/sb_elementary.mp3",
+      "credit": "Elementary by Scott Buckley — released under CC BY 4.0. www.scottbuckley.com.au",
+      "credit_location": "Video description. Keep license attribution with every distributed comparison. Publication formatting to resolve before release under P64.",
+      "sha256": "4fbdcb27a1412782f6422d1bf6f3544cf88d751c35387daf4b44dff50856cae4"
+    }
+  ]
+}

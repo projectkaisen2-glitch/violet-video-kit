@@ -1,0 +1,10 @@
+test_01_interrupt_resume_corrupt_cache (__main__.Reliability.test_01_interrupt_resume_corrupt_cache) ... ok
+test_02_failed_encode_not_published (__main__.Reliability.test_02_failed_encode_not_published) ... ok
+test_03_unknown_output_preserved (__main__.Reliability.test_03_unknown_output_preserved) ... ok
+test_04_source_resource_options_invalidate (__main__.Reliability.test_04_source_resource_options_invalidate) ... ok
+test_05_queue_isolated_success_fail_duplicates (__main__.Reliability.test_05_queue_isolated_success_fail_duplicates) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 17.223s
+
+OK

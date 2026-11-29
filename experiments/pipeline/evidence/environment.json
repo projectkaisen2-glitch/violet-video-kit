@@ -1,0 +1,9 @@
+{
+  "platform": "Linux-7.2.15-arch1-1-x86_64-with-glibc2.44",
+  "python": "3.14.10",
+  "node": "v26.13.0",
+  "ffmpeg": "ffmpeg version n9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "benchmark_fixture_sha256": "b712b94cf3f08a08285e0f26993ed286a1e13d7f4fec38bb02a27bcc72c4e67f",
+  "benchmark_renderer_sha256": "3086feb66623e36a61f5b89fa3a1fd0a018baaabb0192798ad1db9d5b1d11073",
+  "memory_total": "MemTotal:       16003652 kB"
+}

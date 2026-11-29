@@ -1,0 +1,120 @@
+{
+  "dry": false,
+  "voice_sha256": "398e35eb56e780de0d730881b3808d8bbe9cc518e96fbf0be874eb2e5cb75259",
+  "duration": 10.5,
+  "sources": [
+    {
+      "file": "work/audio-assets/keyboard.ogg",
+      "creator": "Anonimski",
+      "license": "CC0-1.0",
+      "recorded": true,
+      "source": "https://commons.wikimedia.org/wiki/File:IBM_M2_sound.ogg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/1/16/IBM_M2_sound.ogg",
+      "sha256": "e620684e9b03b62319fb48da6149392cfd4042615e17a891554f8a9f6ac8515e",
+      "start": 2,
+      "duration": 2.5,
+      "gain_db": -24,
+      "kind": "effect"
+    },
+    {
+      "file": "work/audio-assets/mouse.ogg",
+      "creator": "Darklanlan",
+      "license": "CC0-1.0",
+      "recorded": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Computer_mouse_right_click.ogg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Computer_mouse_right_click.ogg",
+      "sha256": "42933a7bc65a81669ebadfceae25c99d5450acac5d14fbb10647f2ffa5678d2e",
+      "start": 0.5,
+      "duration": 0.6,
+      "gain_db": -26,
+      "kind": "effect"
+    },
+    {
+      "file": "work/audio-assets/elementary.mp3",
+      "creator": "Scott Buckley",
+      "license": "CC-BY-4.0",
+      "source": "https://www.scottbuckley.com.au/library/elementary/",
+      "download": "https://www.scottbuckley.com.au/library/wp-content/uploads/2017/07/sb_elementary.mp3",
+      "credit": "Elementary by Scott Buckley \u2014 released under CC BY 4.0. www.scottbuckley.com.au",
+      "credit_location": "Video description. Keep license attribution with every distributed comparison. Publication formatting to resolve before release under P64.",
+      "sha256": "4fbdcb27a1412782f6422d1bf6f3544cf88d751c35387daf4b44dff50856cae4",
+      "start": 0,
+      "duration": 10.5,
+      "gain_db": -30,
+      "kind": "music"
+    }
+  ],
+  "normalization": {
+    "pass1": {
+      "input_i": "-16.42",
+      "input_tp": "-1.09",
+      "input_lra": "2.50",
+      "input_thresh": "-26.80",
+      "output_i": "-14.98",
+      "output_tp": "-1.50",
+      "output_lra": "0.80",
+      "output_thresh": "-25.37",
+      "normalization_type": "dynamic",
+      "target_offset": "0.98"
+    },
+    "attempts": [
+      {
+        "output": {
+          "input_i": "-14.88",
+          "input_tp": "-1.49",
+          "input_lra": "2.50",
+          "input_thresh": "-25.25",
+          "output_i": "-14.47",
+          "output_tp": "-1.50",
+          "output_lra": "1.10",
+          "output_thresh": "-24.86",
+          "normalization_type": "dynamic",
+          "target_offset": "0.47"
+        },
+        "filter": "loudnorm=I=-14:TP=-1.5:LRA=11:linear=true:measured_I=-16.42:measured_TP=-1.09:measured_LRA=2.50:measured_thresh=-26.80:offset=0.98"
+      },
+      {
+        "output": {
+          "input_i": "-14.25",
+          "input_tp": "-1.50",
+          "input_lra": "2.50",
+          "input_thresh": "-24.62",
+          "output_i": "-14.38",
+          "output_tp": "-1.71",
+          "output_lra": "1.10",
+          "output_thresh": "-24.77",
+          "normalization_type": "dynamic",
+          "target_offset": "0.38"
+        },
+        "filter": "volume=0.8800000000000008dB,aresample=192000,alimiter=limit=0.8413951416451951:level=false:latency=true:attack=5:release=50,aresample=48000"
+      },
+      {
+        "output": {
+          "input_i": "-14.08",
+          "input_tp": "-1.50",
+          "input_lra": "2.40",
+          "input_thresh": "-24.45",
+          "output_i": "-14.38",
+          "output_tp": "-1.86",
+          "output_lra": "1.10",
+          "output_thresh": "-24.77",
+          "normalization_type": "dynamic",
+          "target_offset": "0.38"
+        },
+        "filter": "volume=0.25dB,aresample=192000,alimiter=limit=0.8413951416451951:level=false:latency=true:attack=5:release=50,aresample=48000"
+      }
+    ],
+    "output": {
+      "input_i": "-14.08",
+      "input_tp": "-1.50",
+      "input_lra": "2.40",
+      "input_thresh": "-24.45",
+      "output_i": "-14.38",
+      "output_tp": "-1.86",
+      "output_lra": "1.10",
+      "output_thresh": "-24.77",
+      "normalization_type": "dynamic",
+      "target_offset": "0.38"
+    }
+  }
+}

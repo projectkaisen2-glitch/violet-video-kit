@@ -1,0 +1,60 @@
+{
+  "h": {
+    "times": [
+      0,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.45,
+      0.55,
+      0.8,
+      1,
+      1.2
+    ],
+    "random_checks": 30,
+    "fresh_page_checks": 10,
+    "idle_pass": true,
+    "hashes": {
+      "0": "3f7c30075a1b0f1e9e4bdfee4ead0e141fbb5fd9ef735b9de54f841a9f6918a2",
+      "0.1": "3f7c30075a1b0f1e9e4bdfee4ead0e141fbb5fd9ef735b9de54f841a9f6918a2",
+      "0.15": "8c0b6e43cf1005e2022515352a22d9517218d9d49835b1ebcbf0f4f71f9b3d16",
+      "0.2": "604eb7b79326f7c86c41fdb649e5ef5fc519ccb371c353103a9641186c90d9b8",
+      "0.3": "7dc1b7df8eed9af1c4a2fa522fb5645de7eaffbe1b9c885af90fefc297a39786",
+      "0.45": "f6eb49f925a02f3182147d1e2983c79143e11bcaa1cdf98ecc29258f23a6b745",
+      "0.55": "dc7ab1f947d24d5ac1dc4d4ed0a61112b453c13b9889d35600d61c17cf8a38eb",
+      "0.8": "f8255a1635cdcdb872d5af9f19a7719ff2643048caa804b3bcab4e3d85243aef",
+      "1": "3f58a62fe9b21d3815b17e2fe1a01ecd9668671bd77b205dd2f0572af745c58b",
+      "1.2": "3f58a62fe9b21d3815b17e2fe1a01ecd9668671bd77b205dd2f0572af745c58b"
+    }
+  },
+  "v": {
+    "times": [
+      0,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.45,
+      0.55,
+      0.8,
+      1,
+      1.2
+    ],
+    "random_checks": 30,
+    "fresh_page_checks": 10,
+    "idle_pass": true,
+    "hashes": {
+      "0": "2f78981a10a2b3018a0a421e5ad847937a9f48ae462d3bea97e27f2fd036ab9b",
+      "0.1": "2f78981a10a2b3018a0a421e5ad847937a9f48ae462d3bea97e27f2fd036ab9b",
+      "0.15": "acec2394fa09bf670a7afe085a59400e3304abdc03826e4b9604a96205a8be30",
+      "0.2": "bccde8fbe02aa80cb7fa178d6142ec3d61e3ba3e64e16ba8d55e3aa3d19f88b2",
+      "0.3": "190993afc262a2696faf921d1a2daee7f01a1663c068e6165b160bced509737b",
+      "0.45": "477737cea3d2dbe102952963c3a2767ab4e0a37eec8044f1fda54d26be7866c0",
+      "0.55": "3ef4f025c134db3f88c5517865ed5ce7bfa1538c3f4cc5899b77c1571821d665",
+      "0.8": "dec006c3a8eb11ffd2f27c068aebb0dd0f3e533f34157fcbef089128454682e5",
+      "1": "46b9282e34d57d04ad4991c82f83c70a7dace405a8b738a36fd29f3f85f59b67",
+      "1.2": "46b9282e34d57d04ad4991c82f83c70a7dace405a8b738a36fd29f3f85f59b67"
+    }
+  }
+}

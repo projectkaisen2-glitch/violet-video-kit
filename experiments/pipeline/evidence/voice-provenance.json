@@ -1,0 +1,149 @@
+{
+  "source_wav_sha256": "e22d1aaa8928ff4b1b971cb029fbca9f6d442ae3aa28ab377341f1ba83974313",
+  "source_json_sha256": "b8e7cca82695f0e9f5a9518d1a0b4f9bf5ea3b3f3d674a73fcdd426afb4ef96b",
+  "output_wav_sha256": "398e35eb56e780de0d730881b3808d8bbe9cc518e96fbf0be874eb2e5cb75259",
+  "output_json_sha256": "b8e7cca82695f0e9f5a9518d1a0b4f9bf5ea3b3f3d674a73fcdd426afb4ef96b",
+  "text_sha256": "51251f9ce31564e2ac2d98b1278b3843b6b4fe17fdb79b183b1c58ead47d988c",
+  "validation": {
+    "duration": 9.82375,
+    "sample_count": 235770,
+    "words": 27,
+    "expected_words": 27,
+    "word_sequence_exact": true,
+    "expected": [
+      "github",
+      "python",
+      "and",
+      "visual",
+      "studio",
+      "code",
+      "heres",
+      "the",
+      "bug",
+      "it",
+      "doesnt",
+      "handle",
+      "an",
+      "empty",
+      "list",
+      "ill",
+      "return",
+      "zero",
+      "youre",
+      "ready",
+      "to",
+      "run",
+      "the",
+      "tests",
+      "both",
+      "cases",
+      "pass"
+    ],
+    "actual": [
+      "github",
+      "python",
+      "and",
+      "visual",
+      "studio",
+      "code",
+      "heres",
+      "the",
+      "bug",
+      "it",
+      "doesnt",
+      "handle",
+      "an",
+      "empty",
+      "list",
+      "ill",
+      "return",
+      "zero",
+      "youre",
+      "ready",
+      "to",
+      "run",
+      "the",
+      "tests",
+      "both",
+      "cases",
+      "pass"
+    ],
+    "edge_silence": [
+      0.017208333333333332,
+      0.012833333333333334
+    ],
+    "silence_pass": true,
+    "last_word_end": 9.823
+  },
+  "normalization": {
+    "attempts": [
+      {
+        "pass1": {
+          "input_i": "-16.48",
+          "input_tp": "-0.99",
+          "input_lra": "1.20",
+          "input_thresh": "-26.79",
+          "output_i": "-16.35",
+          "output_tp": "-1.10",
+          "output_lra": "1.20",
+          "output_thresh": "-26.76",
+          "normalization_type": "dynamic",
+          "target_offset": "0.35"
+        },
+        "output": {
+          "input_i": "-16.23",
+          "input_tp": "-1.09",
+          "input_lra": "1.40",
+          "input_thresh": "-26.58",
+          "output_i": "-16.39",
+          "output_tp": "-1.35",
+          "output_lra": "1.30",
+          "output_thresh": "-26.80",
+          "normalization_type": "dynamic",
+          "target_offset": "0.39"
+        },
+        "filter": "loudnorm=I=-16:TP=-1.1:LRA=11:linear=true:measured_I=-16.48:measured_TP=-0.99:measured_LRA=1.20:measured_thresh=-26.79:offset=0.35"
+      },
+      {
+        "pass1": {
+          "input_i": "-16.48",
+          "input_tp": "-0.99",
+          "input_lra": "1.20",
+          "input_thresh": "-26.79",
+          "output_i": "-16.14",
+          "output_tp": "-1.10",
+          "output_lra": "1.20",
+          "output_thresh": "-26.55",
+          "normalization_type": "dynamic",
+          "target_offset": "0.37"
+        },
+        "output": {
+          "input_i": "-16.07",
+          "input_tp": "-1.09",
+          "input_lra": "1.40",
+          "input_thresh": "-26.38",
+          "output_i": "-16.40",
+          "output_tp": "-1.56",
+          "output_lra": "1.30",
+          "output_thresh": "-26.81",
+          "normalization_type": "dynamic",
+          "target_offset": "0.40"
+        },
+        "filter": "loudnorm=I=-15.77:TP=-1.1:LRA=11:linear=true:measured_I=-16.48:measured_TP=-0.99:measured_LRA=1.20:measured_thresh=-26.79:offset=0.37"
+      }
+    ],
+    "output": {
+      "input_i": "-16.07",
+      "input_tp": "-1.09",
+      "input_lra": "1.40",
+      "input_thresh": "-26.38",
+      "output_i": "-16.40",
+      "output_tp": "-1.56",
+      "output_lra": "1.30",
+      "output_thresh": "-26.81",
+      "normalization_type": "dynamic",
+      "target_offset": "0.40"
+    }
+  },
+  "duration_changed": false
+}

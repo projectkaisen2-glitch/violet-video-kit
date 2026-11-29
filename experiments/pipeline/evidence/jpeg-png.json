@@ -1,0 +1,143 @@
+{
+  "frame": 15,
+  "subframe": 2,
+  "mae_8bit": 0.29010986328125,
+  "psnr_db": 43.63593047557981,
+  "edge_mae_8bit": 2.8959466978848254,
+  "changed_pixels_fraction": 0.3957722981770833,
+  "note": "PNG reference is lossless screenshot; metrics compare JPEG93 decode to PNG before final H264. One technical fixture, not a production-quality verdict.",
+  "encoded_frame": {
+    "jpeg": {
+      "mae_to_lossless_mean": 3.496762966579861,
+      "psnr_to_lossless_mean_db": 35.67051615284159
+    },
+    "png": {
+      "mae_to_lossless_mean": 3.0849951171875,
+      "psnr_to_lossless_mean_db": 36.79740735574248
+    }
+  },
+  "jpeg": {
+    "render": {
+      "key": "17497cf328b1dfd3261aa3c6698b0c55e18f6cc83156b8c88ba96aa0ebd3e28f",
+      "options": {
+        "t0": 0.0,
+        "t1": 1.2,
+        "fmt": "h",
+        "mode": "long",
+        "full": true,
+        "thr": 1.5,
+        "frames": "jpeg",
+        "jpeg_quality": 93,
+        "fps": 30,
+        "sub": 5,
+        "size": [
+          2560,
+          1440
+        ],
+        "query": "",
+        "crf": 16,
+        "preset": "medium",
+        "flags": [
+          "--allow-file-access-from-files",
+          "--font-render-hinting=none",
+          "--disable-lcd-text",
+          "--force-color-profile=srgb"
+        ]
+      },
+      "stream": {
+        "width": 2560,
+        "height": 1440,
+        "r_frame_rate": "30/1",
+        "duration": "1.200000",
+        "nb_read_frames": "36"
+      },
+      "frames": 36,
+      "moving": 36,
+      "pass1_seconds": 2.485168894000708,
+      "pass2_seconds": 8.903527015999316,
+      "seconds": 15.589810596000461,
+      "cache_bytes": 22718914
+    },
+    "process": {
+      "command": [
+        ".venv-violet/bin/python",
+        "/tmp/violet-pipeline-final-20261129/tools/render_frames.py",
+        "/tmp/violet-pipeline-final-20261129/fixture/fixture.html",
+        "0",
+        "1.2",
+        "/tmp/violet-pipeline-final-20261129/out/jpeg.mp4",
+        "--frames",
+        "jpeg",
+        "--full",
+        "--keep-frames"
+      ],
+      "seconds": 16.486600481000096,
+      "peak_tree_rss_sampled_bytes": 1223073792,
+      "memory_method": "sum /proc tree VmRSS at 50ms; includes shared-page double counting; sampled lower bound for short peaks",
+      "exit_code": 0
+    },
+    "mp4_bytes": 430675
+  },
+  "png": {
+    "render": {
+      "key": "605539610c46091a906117daaed441bf297159a19cf972dd2a1a58423472833a",
+      "options": {
+        "t0": 0.0,
+        "t1": 1.2,
+        "fmt": "h",
+        "mode": "long",
+        "full": true,
+        "thr": 1.5,
+        "frames": "png",
+        "jpeg_quality": 93,
+        "fps": 30,
+        "sub": 5,
+        "size": [
+          2560,
+          1440
+        ],
+        "query": "",
+        "crf": 16,
+        "preset": "medium",
+        "flags": [
+          "--allow-file-access-from-files",
+          "--font-render-hinting=none",
+          "--disable-lcd-text",
+          "--force-color-profile=srgb"
+        ]
+      },
+      "stream": {
+        "width": 2560,
+        "height": 1440,
+        "r_frame_rate": "30/1",
+        "duration": "1.200000",
+        "nb_read_frames": "36"
+      },
+      "frames": 36,
+      "moving": 36,
+      "pass1_seconds": 2.9687550999997256,
+      "pass2_seconds": 10.24051851799959,
+      "seconds": 19.970060050999564,
+      "cache_bytes": 16343143
+    },
+    "process": {
+      "command": [
+        ".venv-violet/bin/python",
+        "/tmp/violet-pipeline-final-20261129/tools/render_frames.py",
+        "/tmp/violet-pipeline-final-20261129/fixture/fixture.html",
+        "0",
+        "1.2",
+        "/tmp/violet-pipeline-final-20261129/out/png.mp4",
+        "--frames",
+        "png",
+        "--full",
+        "--keep-frames"
+      ],
+      "seconds": 20.896857324999473,
+      "peak_tree_rss_sampled_bytes": 1230094336,
+      "memory_method": "sum /proc tree VmRSS at 50ms; includes shared-page double counting; sampled lower bound for short peaks",
+      "exit_code": 0
+    },
+    "mp4_bytes": 431793
+  }
+}

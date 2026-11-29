@@ -106,3 +106,15 @@ git push --dry-run       # must print nothing alarming (no password prompt, no 4
 ```
 
 Videos are never pushed (`*.mp4` is ignored): only logs and small JPG sheets.
+
+## Motion pipeline improvements (2026-11-29)
+
+Project-local setup: `bash tools/setup_project.sh`. Optional GSAP/Lottie runtime
+for editorial builders: `VIOLET_MOTION=1`; frame format: `VIOLET_FRAMES=jpeg|png`
+(default JPEG 93). Full commands, Shiki preparation, real asciinema recording,
+measured audio, cache/resume guarantees and limits are in
+[docs/MOTION_PIPELINE.md](docs/MOTION_PIPELINE.md). Results and pending approvals:
+[experiments/pipeline/REPORT.md](experiments/pipeline/REPORT.md).
+These changes apply to EP04/EP05 editorial and the new shared renderer;
+legacy EP03/render_local is unchanged. Never start the production watcher
+without the owner's separate instruction.
