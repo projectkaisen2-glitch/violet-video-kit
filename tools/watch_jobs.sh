@@ -25,13 +25,15 @@ while true; do
   if ! [[ "$dir" =~ ^[A-Za-z0-9_/]+$ && "$args" =~ ^[A-Za-z0-9_\ .-]*$ && -f "$dir/run.sh" ]]; then echo "skip bad job $n"; echo "$n" >> "$DONE"; continue; fi
   # collapse duplicates: every pending job with the same command is satisfied by this one run
   dups=$(for k in $(pending); do [ "$(head -1 "$k")" = "$cmd" ] && basename "$k" .job; done)
-  for d in $dups; do echo "$d" >> "$DONE"; done
   [ "$(echo "$dups" | wc -w)" -gt 1 ] && echo "$(date +%H:%M) merged duplicates: $(echo $dups)"
   echo "$(date +%H:%M) start $n: $dir/run.sh $args"
   s=$(date +%s); mark=$(mktemp); 
   if bash "$dir/run.sh" $args > "jobs/log/$n.log" 2>&1; then r=OK; else r=FAIL; fi
   m=$(( ($(date +%s)-s)/60 )); echo "$r in $m min" >> "jobs/log/$n.log"; echo "$(date +%H:%M) $r $n ($m min)"
   mkdir -p "jobs/result/$n"; cp "jobs/log/$n.log" "jobs/result/$n/"; find "$dir/out" -maxdepth 2 -name "*.jpg" -newer "$mark" -exec cp {} "jobs/result/$n/" \; 2>/dev/null; rm -f "$mark"
+  # Do not acknowledge a running job: interruption must leave it resumable.
+  # A completed FAIL is still processed once; its explicit FAIL log is returned.
+  for d in $dups; do echo "$d" >> "$DONE"; done
   git add "jobs/result/$n" >/dev/null 2>&1
   if git commit -qm "job $n: $r" >/dev/null 2>&1; then
     if ! { GIT_TERMINAL_PROMPT=0 git pull -q --rebase 2>/dev/null && GIT_TERMINAL_PROMPT=0 git push -q 2>/dev/null; }; then

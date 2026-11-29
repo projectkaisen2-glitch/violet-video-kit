@@ -11,15 +11,15 @@ $PY build.py $B
 for f in $FMTS; do
   m=long; [ $f = v ] && m=short
   END=$($PY get_end.py $B $f)
-  HS=$(sha1sum out/b$B.html | cut -c1-8)
-  echo "piece $B $f END=$END scene $HS"
+  FRAME_MODE=${VIOLET_FRAMES:-jpeg}
+  HS=$($PY render.py $B 0 $END key.mp4 --fmt $f --mode $m --frames "$FRAME_MODE" --print-key)
+  echo "piece $B $f END=$END render $HS"
   R=raw_${B}_${f}_$HS.mp4
-  [ -f out/$R ] || $PY render.py $B 0 $END $R --fmt $f --mode $m
+  $PY render.py $B 0 $END $R --fmt $f --mode $m --frames "$FRAME_MODE"
   if [ $f = h ]; then SECOND=../voice_in/l$((10#$B)).wav; else SECOND=../voice_in/${TAIL[$B]}.wav; fi
   # voice A starts at 0.35 s, voice B starts 0.8 s after A ends (same numbers as build.py)
   DA=$(ffprobe -v error -show_entries format=duration -of csv=p=0 ../voice_in/$B.wav)
-  DB=$(python3 -c "print(int((0.35+$DA+0.8)*1000))")
-  ffmpeg -y -loglevel error -i out/$R -i ../voice_in/$B.wav -i $SECOND -filter_complex "[1:a]adelay=350|350[a1];[2:a]adelay=$DB|$DB[a2];[a1][a2]amix=inputs=2:normalize=0,apad,atrim=0:$END,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -shortest out/EP05_b${B}_${f}.mp4
+  $PY ../../tools/mux_voice.py "out/$R" "out/EP05_b${B}_${f}.mp4" --voice "../voice_in/$B.wav" --start .35 --voice "$SECOND" --start "$($PY -c "print(0.35+$DA+0.8)")"
   ffmpeg -y -loglevel error -i out/EP05_b${B}_${f}.mp4 -vf "fps=12/$END,scale=$([ $f = h ] && echo 480:270 || echo 216:384),tile=$([ $f = h ] && echo 4x3 || echo 6x2)" -frames:v 1 -q:v 4 out/sheet_b${B}_${f}.jpg
 done
 echo "DONE $B"

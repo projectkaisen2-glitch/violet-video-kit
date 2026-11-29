@@ -21,3 +21,8 @@ part_*
 sb.html
 selftest_diff_*.png
 tmp_*/
+.venv-violet/
+node_modules/
+experiments/pipeline/out/
+experiments/pipeline/work/
+.motion-cache/
