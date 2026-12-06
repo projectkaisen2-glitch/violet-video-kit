@@ -21,3 +21,5 @@ part_*
 sb.html
 selftest_diff_*.png
 tmp_*/
+blake/**/out/*.png
+blake/**/out/master/
