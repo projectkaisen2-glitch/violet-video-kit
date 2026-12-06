@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Blake EP01 · opening v2 · The A inside HATE</title>
+<style>
+@font-face{font-family:"Blake Sub";font-weight:600;src:url("../../../fontpack/fonts/InterDisplay-SemiBold.otf") format("opentype")}
+@font-face{font-family:"Blake Sub";font-weight:700;src:url("../../../fontpack/fonts/InterDisplay-Bold.otf") format("opentype")}
+html,body{margin:0;padding:0;background:#06080B;overflow:hidden}
+#frame{position:relative;width:1080px;height:1920px;overflow:hidden;background:#06080B}
+#gl{position:absolute;left:0;top:0;width:1080px;height:1920px;display:block}
+#sub{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-family:"Blake Sub","Inter Display",sans-serif;line-height:1.12;letter-spacing:-0.012em;
+  text-shadow:0 2px 18px rgba(3,5,8,.55);font-feature-settings:"ss01","cv11";opacity:0}
+</style>
+</head>
+<body>
+<div id="frame"><canvas id="gl" width="1080" height="1920"></canvas><div id="sub"></div></div>
+<script src="fonts.js"></script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script type="module" src="scene.js"></script>
+</body>
+</html>
